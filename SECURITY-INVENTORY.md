@@ -2,8 +2,8 @@
 
 This file is generated automatically and should not be edited by hand. It lists every known security vulnerability in the software this project depends on, and what can be done about each one.
 
-**Last checked:** 15 December 2026  
-**Vulnerabilities currently open:** 25  
+**Last checked:** 16 December 2026  
+**Vulnerabilities currently open:** 26  
 **Vulnerabilities resolved since tracking began:** 7
 
 ## What is open now
@@ -12,15 +12,15 @@ This file is generated automatically and should not be edited by hand. It lists 
 | --- | ---: |
 | Critical | 3 |
 | High | 8 |
-| Medium | 12 |
+| Medium | 13 |
 | Low | 2 |
-| **Total** | **25** |
+| **Total** | **26** |
 
 Severity is the rating published by the public vulnerability databases, not an assessment of how this project uses the software. A high severity vulnerability in a component that is never reached may present little practical risk, and judging that is a human decision this tool does not make.
 
-### Can be fixed by updating (25)
+### Can be fixed by updating (26)
 
-25 of the 25 open vulnerabilities have a newer version of the affected software available that resolves them.
+26 of the 26 open vulnerabilities have a newer version of the affected software available that resolves them.
 
 ### No fix available (0)
 
@@ -51,6 +51,7 @@ Every open vulnerability has a published fix available.
 | requests | Python (PyPI) | 2.19.1 | Medium | CVE-2024-35195 | 2.32.0 |
 | requests | Python (PyPI) | 2.19.1 | Medium | CVE-2024-47081 | 2.32.4 |
 | requests | Python (PyPI) | 2.19.1 | Medium | CVE-2026-25645 | 2.33.0 |
+| semver | JavaScript (npm) | 5.7.1 | Medium | CVE-2026-137201 | 5.7.3 |
 | setuptools | Python (PyPI) | 65.5.0 | Medium | CVE-2026-59890 | 83.0.0 |
 | urllib3 | Python (PyPI) | 2.7.0 | Medium | CVE-2026-97688 | 2.8.0 |
 | node-fetch | JavaScript (npm) | 2.6.0 | Low | CVE-2020-15168 | 2.6.1 |
@@ -74,10 +75,10 @@ Every open vulnerability has a published fix available.
 
 | | |
 | --- | --- |
-| Date of this check | 15 December 2026 |
+| Date of this check | 16 December 2026 |
 | Software inventory produced by | Syft 1.51.0 |
 | Vulnerabilities identified by | Grype 0.117.0 |
-| Vulnerability data published on | 15 December 2026 |
+| Vulnerability data published on | 16 December 2026 |
 
 The check runs automatically on a schedule. The full list of software components is recorded under `sboms/`, one file per day the check ran, so the absence of a file for a given date means no check ran that day.
 
